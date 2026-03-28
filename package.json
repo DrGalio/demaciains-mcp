@@ -1,0 +1,27 @@
+{
+  "name": "@drgalio/demaciains-mcp",
+  "version": "1.0.0",
+  "mcpName": "io.github.DrGalio/demaciains",
+  "description": "19 AI business intelligence tools via x402 protocol — SEO audit, lead scoring, company enrichment, and more. Pay-per-use on Base network.",
+  "main": "dist/index.js",
+  "bin": {
+    "demaciains-mcp": "dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrGalio/demaciains-api.git"
+  },
+  "keywords": ["mcp", "x402", "ai", "seo", "lead-scoring", "business-intelligence", "pay-per-use", "base", "crypto"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  }
+}
